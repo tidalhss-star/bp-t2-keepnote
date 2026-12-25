@@ -2,5 +2,6 @@ User-agent: *
 Allow: /
 
 Sitemap: https://keepnote.shop/sitemap.xml
-Sitemap: https://keepnote.shop/sitemap-pages.xml
 Sitemap: https://keepnote.shop/sitemap-index.xml
+
+Sitemap: https://keepnote.shop/sitemap-pages.xml
